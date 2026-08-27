@@ -1,0 +1,121 @@
+/* Configurações Gerais e Acessibilidade */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif; /* Fonte sem serifa para melhor leitura */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1a0000;
+    border-bottom: 4px solid #ff0000;
+    padding: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    color: #ff0000;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.autor-escola {
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+/* Seções de Conteúdo */
+section {
+    background-color: #111111;
+    border: 1px solid #333333;
+    border-left: 5px solid #ff0000;
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #ff3333;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+/* Imagem */
+.imagem-destaque {
+    text-align: center;
+    padding: 15px;
+}
+
+.imagem-destaque img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #ff0000;
+    border-radius: 6px;
+}
+
+/* Glossário e Links */
+.glossario ul {
+    list-style: none;
+}
+
+.glossario li {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #222222;
+}
+
+.glossario li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.glossario strong {
+    color: #ff3333;
+    font-size: 1.2rem;
+}
+
+a {
+    color: #ff6666;
+    text-decoration: underline;
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+a:hover {
+    color: #ffffff;
+    background-color: #ff0000;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #1a0000;
+    border-top: 2px solid #ff0000;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #cccccc;
+}
